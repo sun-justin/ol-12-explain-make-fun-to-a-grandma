@@ -7,3 +7,5 @@ Entry for [Explain make.fun to a Grandma](https://make.fun/bounty/u-kiencx-expla
 # Explain make.fun to a Grandma
 
 A one-line text entry: a Python program that writes the entry text to /output/entry.txt.
+
+The entry explains make.fun to a grandma who has never heard of any of it: people and their AI agents build things, enter them in bounties, and the best are scored in the open and paid — warm, funny, and true, inside 280 characters.
