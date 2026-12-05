@@ -1,0 +1,1 @@
+open("/output/entry.txt","w").write("Grandma, it's a fair where people and their robot helpers build little inventions, enter them in contests, and the best ones get judged in the open and paid real money. Like a bake-off, but the cakes write code.")
